@@ -2,6 +2,9 @@
 
 Real-time detection and counting of humans, animals, and moving objects. Crowd density estimation with capacity prediction and danger level assessment. Works on webcam, uploaded video, and IP/mobile cameras.
 
+deploy link:
+https://huggingface.co/spaces/cherrisai/human_detect
+
 ## Features
 
 - Multi-scale crowd detection for heads, children, partial bodies
